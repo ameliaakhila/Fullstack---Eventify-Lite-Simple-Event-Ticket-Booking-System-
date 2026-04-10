@@ -11,8 +11,6 @@ Project ini dibuat untuk kebutuhan belajar dan implementasi alur dasar sistem ti
 - melihat daftar tiket
 - membuat event baru
 
-Dokumen requirement utama ada di:
-- `frontend/SRS.md`
 
 ## Tujuan Project
 
