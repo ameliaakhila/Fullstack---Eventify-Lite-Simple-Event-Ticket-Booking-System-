@@ -1,0 +1,45 @@
+@import url('https://fonts.googleapis.com/css2?family=Nunito:wght@500;700;800&family=Sora:wght@600;700&display=swap');
+
+:root {
+  --paper: #f3f6f2;
+  --surface: #ffffff;
+  --stroke: #d8e3dc;
+  --ink-900: #143024;
+  --ink-700: #436154;
+  --teal-100: #d7f2ea;
+  --teal-300: #73ceb8;
+  --teal-400: #4fbca1;
+  --teal-500: #28aa8b;
+  --teal-700: #0a6e78;
+  --shadow: 0 8px 20px rgba(14, 54, 46, 0.08);
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-height: 100svh;
+  color: var(--ink-900);
+  font-family: 'Nunito', 'Segoe UI', sans-serif;
+  background:
+    radial-gradient(circle at 12% 8%, rgba(79, 188, 161, 0.25), rgba(79, 188, 161, 0) 35%),
+    radial-gradient(circle at 88% 12%, rgba(10, 110, 120, 0.2), rgba(10, 110, 120, 0) 40%),
+    linear-gradient(180deg, #f9fffb 0%, #eef8f3 100%);
+}
+
+h1,
+h2,
+h3 {
+  font-family: 'Sora', 'Trebuchet MS', sans-serif;
+  color: var(--ink-900);
+}
+
+p {
+  line-height: 1.55;
+}
+
+#root {
+  min-height: 100svh;
+}
