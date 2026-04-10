@@ -1,43 +1,83 @@
-@import url('https://fonts.googleapis.com/css2?family=Nunito:wght@500;700;800&family=Sora:wght@600;700&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Manrope:wght@500;600;700;800&family=Outfit:wght@600;700&display=swap');
 
 :root {
-  --paper: #f3f6f2;
+  --bg-canvas: #f4f7fb;
+  --bg-accent-a: rgba(35, 79, 162, 0.12);
+  --bg-accent-b: rgba(15, 122, 87, 0.1);
   --surface: #ffffff;
-  --stroke: #d8e3dc;
-  --ink-900: #143024;
-  --ink-700: #436154;
-  --teal-100: #d7f2ea;
-  --teal-300: #73ceb8;
-  --teal-400: #4fbca1;
-  --teal-500: #28aa8b;
-  --teal-700: #0a6e78;
-  --shadow: 0 8px 20px rgba(14, 54, 46, 0.08);
+  --surface-soft: #f8fafc;
+  --surface-strong: #eef3fb;
+  --stroke-soft: #dbe4f0;
+  --stroke-strong: #c4d4e9;
+  --text-title: #0b1f3a;
+  --text-body: #415673;
+  --text-muted: #637992;
+  --brand-600: #2353a3;
+  --brand-700: #1a4387;
+  --brand-100: #e8f0ff;
+  --success-bg: #e8f9f1;
+  --success-border: #bfe9d3;
+  --success-text: #146647;
+  --danger-bg: #feeeef;
+  --danger-border: #f4c5c9;
+  --danger-text: #9f2632;
+  --shadow-sm: 0 6px 14px rgba(18, 44, 77, 0.06);
+  --shadow-md: 0 14px 28px rgba(20, 47, 84, 0.08);
+  --radius-sm: 10px;
+  --radius-md: 14px;
+  --radius-lg: 20px;
+  --space-1: 0.25rem;
+  --space-2: 0.5rem;
+  --space-3: 0.75rem;
+  --space-4: 1rem;
+  --space-5: 1.25rem;
+  --space-6: 1.5rem;
+  --space-8: 2rem;
+  --space-10: 2.5rem;
 }
 
 * {
   box-sizing: border-box;
 }
 
+html,
 body {
   margin: 0;
+  padding: 0;
+}
+
+body {
   min-height: 100svh;
-  color: var(--ink-900);
-  font-family: 'Nunito', 'Segoe UI', sans-serif;
+  color: var(--text-body);
+  font-family: 'Manrope', 'Segoe UI', sans-serif;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
   background:
-    radial-gradient(circle at 12% 8%, rgba(79, 188, 161, 0.25), rgba(79, 188, 161, 0) 35%),
-    radial-gradient(circle at 88% 12%, rgba(10, 110, 120, 0.2), rgba(10, 110, 120, 0) 40%),
-    linear-gradient(180deg, #f9fffb 0%, #eef8f3 100%);
+    radial-gradient(circle at 10% 0%, var(--bg-accent-a), transparent 36%),
+    radial-gradient(circle at 90% 10%, var(--bg-accent-b), transparent 32%),
+    linear-gradient(180deg, #f8fbff 0%, var(--bg-canvas) 100%);
 }
 
 h1,
 h2,
 h3 {
-  font-family: 'Sora', 'Trebuchet MS', sans-serif;
-  color: var(--ink-900);
+  font-family: 'Outfit', 'Trebuchet MS', sans-serif;
+  color: var(--text-title);
+  margin: 0;
+  line-height: 1.2;
 }
 
 p {
-  line-height: 1.55;
+  line-height: 1.6;
+  margin: 0;
+}
+
+a,
+button,
+input,
+textarea,
+select {
+  font: inherit;
 }
 
 #root {
